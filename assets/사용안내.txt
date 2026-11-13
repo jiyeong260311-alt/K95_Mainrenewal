@@ -1,0 +1,9 @@
+K95 — 기능 복원판
+Live Server에서 index.html을 엽니다. 설치 및 빌드는 없습니다.
+index.html: 홈과 Three.js / works.html: 목록과 상세·확대 팝업
+studio.html: 소개·서비스·팀·수상 / contact.html: 연락처
+style.css와 script.js를 네 페이지가 공유합니다.
+EN/IT 전환, 쿠키 설정, 작품 보기와 필터 상태를 지원합니다.
+작품 링크는 works.html#project-작품이름 형태입니다.
+Three.js는 assets/three에 있고 홈에서만 불러옵니다.
+원본 에셋: https://k95.it/en. 라이브러리 라이선스: assets/three/LICENSE.txt.
