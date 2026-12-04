@@ -1,12 +1,12 @@
-K95 REDESIGN — 소스 업데이트
+K95 REDESIGN — Interaction Restoration V2
 
-1. 기존 K95_Simple_Three(1).zip을 압축 해제합니다.
-2. 이 ZIP을 별도로 압축 해제하고, 포함된 HTML/CSS/JS 8개 파일을 기존 K95_Simple_Three 폴더에 복사하여 덮어씁니다.
-3. 기존 assets 폴더는 그대로 보존합니다. 이미지, 모델, Three.js, 기존 폰트는 원본 ZIP에서 사용합니다.
-4. VS Code로 해당 폴더를 열고 index.html을 Live Server로 실행합니다.
-   또는 폴더에서 python -m http.server 8000 (Windows: py -m http.server 8000)을 실행한 후 http://localhost:8000/index.html 접속.
+전체 실행용 ZIP입니다. assets 포함. 압축 해제 후 VS Code로 폴더를 열고 index.html을 Live Server로 실행하세요.
+또는 폴더에서 Windows: py -m http.server 8000 / macOS: python3 -m http.server 8000 실행 후 http://localhost:8000/index.html 접속.
 
-인트로는 탭 최초 방문에만 표시되며 Skip 또는 최대 약 2.5초 후 닫힙니다. 진행 표시에는 Three.js가 보고하는 리소스 처리 개수를 사용합니다.
-문의 폼은 로컬 시연용으로 입력 검증과 미리보기만 제공하며 실제 전송/저장은 하지 않습니다.
-업종 분류와 카드 요약은 원본 프로젝트 설명을 기준으로 작성한 리뉴얼용 분류입니다. 작업 프로세스는 제안입니다.
-검수: JS 문법 검사 및 HTML 내부 링크/자산 존재 검사 수행. 실행 환경 정책으로 브라우저 탐색이 차단되어 실제 렌더링/3D/터치 테스트는 미완료입니다.
+기존 5개 HTML 및 공통 CSS/JS 구조를 유지했습니다. K95_Mainrenewal의 js/app.js 및 css/style.css의 롤링 문자 방식과 커서/하단 필터 구조를 참조했습니다.
+- All Works: 하단 팝업 분류 필터 복원, 기존 업종 필터/검색/초기화/Grid/List 유지.
+- 모든 페이지: 원형 커서 및 상단 메뉴 글자 롤링. Contact 이메일에도 적용.
+- Intro: 마스크 타이포그래피, 두 번째 줄 강조색, 화면 와이프 전환. 준비 완료 시 최소 2.8초, 최대 4.2초에 종료 시작(전환 약 0.68초), Skip 지원. 탭 최초 방문만 재생.
+- 원본 Three.js, 이미지, 폰트 유지. 문의 폼은 실제 전송하지 않는 시연용.
+- 터치 및 모션 감소 환경에서 커서/롤링 간소화.
+검수: JS 문법 및 HTML 자산 경로 검사. Chromium 탐색은 실행 환경 정책(ERR_BLOCKED_BY_ADMINISTRATOR)으로 차단되어 실제 브라우저 동작은 확인하지 못했습니다.

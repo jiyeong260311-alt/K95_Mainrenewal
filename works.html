@@ -38,14 +38,14 @@
           <button data-view="grid" aria-pressed="true">Grid</button>
           <button data-view="list" aria-pressed="false">List</button></div>
       </div>
-      <div id="filters" role="group" aria-label="Filter projects">
+      <div class="filter-dock"><button id="filter-toggle" class="glass" aria-expanded="false" aria-controls="filters">Filter · All (20)</button><div id="filters" class="glass" role="group" aria-label="Filter projects" hidden><button id="filter-close" aria-label="Close filters">×</button>
         <button class="is-active" data-filter="All" aria-pressed="true">All <span>(20)</span></button>
         <button data-filter="Branding" aria-pressed="false">Branding <span>(11)</span></button>
         <button data-filter="Packaging" aria-pressed="false">Packaging <span>(2)</span></button>
         <button data-filter="Editorial" aria-pressed="false">Editorial <span>(5)</span></button>
         <button data-filter="Web Design" aria-pressed="false">Web Design <span>(4)</span></button>
         <button data-filter="Type Design" aria-pressed="false">Type Design <span>(2)</span></button>
-      </div>
+      </div></div>
       <div class="filter-tools"><label>Industry <select id="industry-filter"><option value="All">All industries</option><option>Culture &amp; events</option><option>Design &amp; typography</option><option>Mobility &amp; transport</option><option>Public &amp; education</option><option>Real estate &amp; interiors</option><option>Technology</option><option>Tourism</option></select></label><label>Search <input id="work-search" type="search" placeholder="Project, category, industry…"></label><button id="reset-filters" class="glass">Reset ↗</button></div><p id="filter-result" class="eyebrow" role="status">20 projects</p>
       <p id="no-projects" hidden>No matching projects. Try another filter.</p><div id="project-grid" class="project-grid">
       <!-- 작품 1: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->

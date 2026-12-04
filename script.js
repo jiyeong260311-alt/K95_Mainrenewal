@@ -56,10 +56,18 @@ function applyFilters() {
     card.hidden = !match; if(match) count++;
   }
   filterButtons.forEach(b=>{ const active=b.dataset.filter===activeCategory; b.classList.toggle('is-active',active); b.setAttribute('aria-pressed',String(active)); });
+  document.querySelector('#filter-toggle').textContent = `Filter · ${activeCategory} (${count})`;
   document.querySelector('#filter-result').textContent=`${count} / ${cards.length} projects`;
   document.querySelector('#no-projects').hidden=count!==0;
 }
 if(projectGrid){
+  const dock=document.querySelector('.filter-dock'), panel=document.querySelector('#filters'), toggle=document.querySelector('#filter-toggle');
+  function setFilterOpen(open,focus=false){panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(focus)(open?document.querySelector('#filter-close'):toggle).focus({preventScroll:true});}
+  toggle.addEventListener('click',()=>setFilterOpen(panel.hidden,true));
+  document.querySelector('#filter-close').addEventListener('click',()=>setFilterOpen(false,true));
+  filterButtons.forEach(b=>b.addEventListener('click',()=>setFilterOpen(false,true)));
+  document.addEventListener('pointerdown',e=>{if(!dock.contains(e.target))setFilterOpen(false);});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden)setFilterOpen(false,true);});
   if([...industryFilter.options].some(o=>o.value===params.get('industry'))) industryFilter.value=params.get('industry');
   filterButtons.forEach(b=>b.addEventListener('click',()=>{activeCategory=b.dataset.filter;applyFilters();}));
   industryFilter.addEventListener('change',applyFilters); workSearch.addEventListener('input',applyFilters);
@@ -401,3 +409,27 @@ if(inquiryForm){
  });
  document.querySelector('#copy-inquiry').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.querySelector('#inquiry-preview').textContent);document.querySelector('#copy-status').textContent=' Copied.';}catch{document.querySelector('#copy-status').textContent=' Select and copy the preview manually.';}});
 }
+
+// Shared original-style cursor and rolling typography on every page.
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const fine = matchMedia('(hover: hover) and (pointer: fine)');
+const cursor = document.createElement('div');
+cursor.className='custom-cursor'; cursor.setAttribute('aria-hidden','true'); document.body.append(cursor);
+let cursorX=-100,cursorY=-100;
+document.addEventListener('pointermove',e=>{
+  if(!fine.matches||motion.matches||e.pointerType==='touch')return;
+  const host=e.target.closest('dialog[open]')||document.body;
+  if(cursor.parentElement!==host)host.append(cursor);
+  cursorX=e.clientX;cursorY=e.clientY;
+  cursor.style.left=cursorX+'px';cursor.style.top=cursorY+'px';
+  cursor.classList.add('cursor-visible'); document.body.classList.add('custom-pointer-active');
+  cursor.classList.toggle('cursor-hover',!!e.target.closest('a,button,summary,input,select,textarea,label'));
+},{passive:true});
+document.addEventListener('pointerout',e=>{if(!e.relatedTarget){cursor.classList.remove('cursor-visible');document.body.classList.remove('custom-pointer-active');}});
+window.addEventListener('blur',()=>{cursor.classList.remove('cursor-visible');document.body.classList.remove('custom-pointer-active');});
+document.querySelectorAll('#main-nav a, .contact-email').forEach(link=>{
+  const label=link.textContent.trim(); link.setAttribute('aria-label',label);
+  const rolling=document.createElement('span');rolling.className='rolling-text';rolling.setAttribute('aria-hidden','true');
+  [...label.toUpperCase()].forEach((c,i)=>{const ch=document.createElement('span');ch.className='rolling-char';ch.style.setProperty('--i',i);for(let j=0;j<2;j++){const layer=document.createElement('span');layer.textContent=c===' '?'\u00a0':c;ch.append(layer);}rolling.append(ch);});
+  link.replaceChildren(rolling);
+});

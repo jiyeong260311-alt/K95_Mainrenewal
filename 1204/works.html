@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- 실행: VS Code에서 이 폴더를 열고 index.html을 Live Server로 실행하세요. -->
+  <!-- 페이지별 HTML을 수정하고, style.css와 script.js는 공통으로 사용합니다. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Studio K95 - brand, digital and type design. A simple multi-page study website.">
+  <meta name="theme-color" content="#1500e1">
+  <title>All Works - K95</title>
+  <link rel="icon" href="assets/Logo_286f9ecac6.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <!-- three라는 이름을 assets 안의 실제 라이브러리 파일로 연결합니다. -->
+  <script type="importmap">{"imports":{"three":"./assets/three/three.module.js"}}</script>
+  <script type="module" src="script.js"></script>
+</head>
+<body data-page="works">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- 공통 메뉴: href에 다른 HTML 파일의 이름을 적습니다. -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="K95 home">
+      <img src="assets/Logo_286f9ecac6.svg" alt="K95" width="95" height="32" >
+    </a>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="works.html" aria-current="page">All Works</a><a href="services.html">Services</a>
+      <a href="studio.html">Studio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button id="menu-button" class="glass" aria-controls="main-nav" aria-expanded="false">• MENU</button>
+  </header>
+  
+  <main id="main" tabindex="-1">
+    <section id="works" class="works-section" aria-labelledby="works-title">
+      <div class="section-heading"><div>
+        <p class="eyebrow">Selected projects / 20</p>
+        <h1 id="works-title">All Works</h1></div>
+        <div class="view-switch glass" role="group" aria-label="View mode">
+          <button data-view="grid" aria-pressed="true">Grid</button>
+          <button data-view="list" aria-pressed="false">List</button></div>
+      </div>
+      <div id="filters" role="group" aria-label="Filter projects">
+        <button class="is-active" data-filter="All" aria-pressed="true">All <span>(20)</span></button>
+        <button data-filter="Branding" aria-pressed="false">Branding <span>(11)</span></button>
+        <button data-filter="Packaging" aria-pressed="false">Packaging <span>(2)</span></button>
+        <button data-filter="Editorial" aria-pressed="false">Editorial <span>(5)</span></button>
+        <button data-filter="Web Design" aria-pressed="false">Web Design <span>(4)</span></button>
+        <button data-filter="Type Design" aria-pressed="false">Type Design <span>(2)</span></button>
+      </div>
+      <div class="filter-tools"><label>Industry <select id="industry-filter"><option value="All">All industries</option><option>Culture &amp; events</option><option>Design &amp; typography</option><option>Mobility &amp; transport</option><option>Public &amp; education</option><option>Real estate &amp; interiors</option><option>Technology</option><option>Tourism</option></select></label><label>Search <input id="work-search" type="search" placeholder="Project, category, industry…"></label><button id="reset-filters" class="glass">Reset ↗</button></div><p id="filter-result" class="eyebrow" role="status">20 projects</p>
+      <p id="no-projects" hidden>No matching projects. Try another filter.</p><div id="project-grid" class="project-grid">
+      <!-- 작품 1: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-01" class="project-card" data-categories="Branding|Packaging" data-industry="Mobility &amp; transport" data-summary="Motorcycle helmet visual identity and packaging.">
+        <button class="project-open" aria-label="MN 상세 보기">
+          <img src="assets/cover_9f63b925ac.webp" alt="MN" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">MN</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding · Packaging / Mobility &amp; transport<span class="card-description">Motorcycle helmet visual identity and packaging.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding / Packaging</p>
+          <p>MN is a new Italian motorcycle helmet brand that combines technical performance with a minimalist, contemporary aesthetic. Our work focused on designing the brand’s entire visual ecosystem. The challenge was to create a visual language capable of living on 3D surfaces while remaining iconic, bold, and unmistakable in every expression.</p>
+          <p>MN’s identity is rooted in geometric precision, high contrast, and a stripped-back visual rhythm.</p>
+          <p>In a market often overwhelmed by graphic overload, we pursued a direction that is technical, essential, and distinctly contemporary, the kind of clarity that stands out through silence rather than excess.</p>
+          <p>The MN monogram is built on a sharp, directional geometry. We designed the two letters to also function as a bold, standalone symbol immediately recognizable and visually impactful. Designed for high readability on curved surfaces, the logo becomes a structural element that anchors the entire visual system.</p>
+          <p>The packaging system was designed to give each helmet model a strong, unmistakable presence through its own dedicated color.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_9f63b925ac.webp" alt="MN - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/MN_Logo_5cfe018111.webp" alt="MN - 2" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/targa_1b0ba61770.webp" alt="MN - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/biglietti_e833722bb2.webp" alt="MN - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/mn_21644460d6.webp" alt="MN - 5" width="1920" height="1131" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/moto_corsa_ce5d0ef6f4.jpg" alt="MN - 6" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/mn_adv_1cd58c91c5.webp" alt="MN - 7" width="1920" height="1127" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/pack_75d2ce1b57.webp" alt="MN - 8" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/pack_full_5e805a8d8b.webp" alt="MN - 9" width="1920" height="1440" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/packaging_aperto_e7df64452b.webp" alt="MN - 10" width="1800" height="1060" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/pack_multi_4b70d9ee58.jpg" alt="MN - 11" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/Frame_76_248bf309f5.webp" alt="MN - 12" width="1920" height="1207" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 13 확대"><img src="assets/Frame_77_e1bfe20e06.webp" alt="MN - 13" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 14 확대"><img src="assets/1045_840985f329.webp" alt="MN - 14" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 15 확대"><img src="assets/mn_one_50311c51dd.webp" alt="MN - 15" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 16 확대"><img src="assets/coveramts_0ed2147794.webp" alt="MN - 16" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 2: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-02" class="project-card" data-categories="Branding" data-industry="Mobility &amp; transport" data-summary="Pass cards for Catania public transport.">
+        <button class="project-open" aria-label="AMTS Card 상세 보기">
+          <img src="assets/coveramts_0ed2147794.webp" alt="AMTS Card" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">AMTS Card</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding / Mobility &amp; transport<span class="card-description">Pass cards for Catania public transport.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding</p>
+          <p>For AMTS (Azienda Metropolitana Trasporti e Sosta) in Catania, we worked on a series of pass cards designed for different user categories. A project that may seem simple at first glance, but is actually quite delicate: because when design becomes part of a public service, it needs to be clear, accessible, and recognizable, while also being able to speak to people in the right way.</p>
+          <p>We started from three main categories: employees and family, former employees and spouse, and people with disabilities. From there, we built a visual system made of geometric shapes and gradients, in continuity with the AMTS visual identity.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/coveramts_0ed2147794.webp" alt="AMTS Card - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/tessere_beb9013ece.webp" alt="AMTS Card - 2" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/AMTS_2_bc3d635bf2.webp" alt="AMTS Card - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/AMTS_7_d4cd3a217f.webp" alt="AMTS Card - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/AMTS_9d00ff9c60.webp" alt="AMTS Card - 5" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/AMTS_6_479a99e364.webp" alt="AMTS Card - 6" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/AMTS_8_e2ca3d49a3.webp" alt="AMTS Card - 7" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/Frame_47_b43c8446df.webp" alt="AMTS Card - 8" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 3: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-03" class="project-card" data-categories="Branding" data-industry="Technology" data-summary="Brand identity for a restaurant ERP system.">
+        <button class="project-open" aria-label="Tap2  상세 보기">
+          <img src="assets/Frame_47_b43c8446df.webp" alt="Tap2 " width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Tap2 </span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding / Technology<span class="card-description">Brand identity for a restaurant ERP system.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding</p>
+          <p>TAP2 is an AI-first ERP system born between Italy and Netherlands, designed to optimize paym​​​​​​​ent processing, employee scheduling, and data analysis, all through a mobile-first experience tailored to the restaurant industry. We were asked to create a brand identity that would resonate with a Dutch audience used to minimal and rigorous design, while still leaving room for international growth.</p>
+          <p>Two stylized POS devices, viewed from the side, form the number 2, a core element of the brand’s name. The symbol is tilted at a 35° angle to suggest motion, digital flow and a tap gesture, a nod to fast interactions and real-time operations.</p>
+          <p>The visual language combines strong geometry with soft gradients and 3D glassy elements to express clarity, depth and tech precision. The typography is clean and modern, designed for UI readability and brand consistency.</p>
+          <p>The symbol adapts across different contexts: from app icons and product UI to physical devices and printed materials, maintaining clarity at any scale.</p>
+          <p>We enriched the brand with 3D-styled visual assets representing the ecosystem around TAP2: credit cards, stylized POS terminals, digital coins and mobile phones, all rendered with a glass-reflection style.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/Frame_47_b43c8446df.webp" alt="Tap2  - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/branding_5553da29c9.webp" alt="Tap2  - 2" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/construction_symbol_5e3938c86f.webp" alt="Tap2  - 3" width="1800" height="1060" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/construction_symbol_b_89b921560a.webp" alt="Tap2  - 4" width="1800" height="1060" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/astuccio_ef3a08cd54.webp" alt="Tap2  - 5" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/1020_ee3159fcfc.webp" alt="Tap2  - 6" width="1800" height="1060" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/1025_f7d6a6238b.webp" alt="Tap2  - 7" width="1800" height="1060" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/Frame_49_ce00d9a4cd.webp" alt="Tap2  - 8" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/Frame_50_97c1518384.webp" alt="Tap2  - 9" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/portachiavi_e344471acb.jpg" alt="Tap2  - 10" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/tap2_b9ac659e21.webp" alt="Tap2  - 11" width="1486" height="992" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/1034_c63d3dcf16.webp" alt="Tap2  - 12" width="1800" height="1060" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 13 확대"><img src="assets/Frame_53_9a6c26724d.webp" alt="Tap2  - 13" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 14 확대"><img src="assets/Frame_52_0c407ca6b9.webp" alt="Tap2  - 14" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 15 확대"><img src="assets/1038_644c5d4422.webp" alt="Tap2  - 15" width="1800" height="1060" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 16 확대"><img src="assets/Frame_55_d1b9c06478.webp" alt="Tap2  - 16" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 4: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-04" class="project-card" data-categories="Editorial" data-industry="Culture &amp; events" data-summary="Photography exhibition identity and catalogue.">
+        <button class="project-open" aria-label="ACAF / Riti della Settimana Santa 상세 보기">
+          <img src="assets/Frame_55_d1b9c06478.webp" alt="ACAF / Riti della Settimana Santa" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">ACAF / Riti della Settimana Santa</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Editorial / Culture &amp; events<span class="card-description">Photography exhibition identity and catalogue.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Editorial</p>
+          <p>We developed the visual identity for the exhibition “Rites of Holy Week in Sicily,” a group photography show curated by ACAF members and dedicated to one of the most intense and deeply rooted ritual traditions of Southern Italy. The project included the design of the poster, the catalogue, and a visual system able to support the content with respect, strength, and coherence.</p>
+          <p>The idea behind the project was to find a precise balance between the sacred and the contemporary, avoiding both rhetorical emphasis and a purely decorative approach. We worked on an essential visual language in which typography was not just a supporting element, but a presence capable of engaging with the images and reinforcing their meaning.</p>
+          <p>Graphic design thus became a tool to make devotion visible through design: a measured system, able to bring rhythm, intensity, and recognizability to the visual narrative. The poster and catalogue emerged from this tension between sacred art and contemporary typography, transforming the ritual into a respectful yet impactful visual experience.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/Frame_55_d1b9c06478.webp" alt="ACAF / Riti della Settimana Santa - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/1049_c66b711771.webp" alt="ACAF / Riti della Settimana Santa - 2" width="1920" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/Frame_60_3dacc9bb5b.webp" alt="ACAF / Riti della Settimana Santa - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/Frame_61_ec4799d7ad.webp" alt="ACAF / Riti della Settimana Santa - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/Mostra_10_24577749b7.webp" alt="ACAF / Riti della Settimana Santa - 5" width="1920" height="1282" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/Mostra_11_2bec3aa257.webp" alt="ACAF / Riti della Settimana Santa - 6" width="1920" height="1458" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/Frame_54_result_cb2c59b7b4.webp" alt="ACAF / Riti della Settimana Santa - 7" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 5: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-05" class="project-card" data-categories="Branding" data-industry="Tourism" data-summary="Identity for a local tourism initiative.">
+        <button class="project-open" aria-label="Cosmo 상세 보기">
+          <img src="assets/Frame_54_result_cb2c59b7b4.webp" alt="Cosmo" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Cosmo</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding / Tourism<span class="card-description">Identity for a local tourism initiative.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding</p>
+          <p>Together with designer Gianni Famà, we developed the visual identity for Cosmo. Cosmo stands for Cosenza Micro Mondi, an initiative created to attract a new community to the city of Cosenza, Italy, by promoting authentic tourism and strengthening the deep connection with the local area.</p>
+          <p>We developed a layered and engaging visual identity for COSMO. We imagined Cosenza as a cosmic map, where neighborhoods become the planets of a galaxy waiting to be explored. People are seen as astronauts, ready to discover the micro-realities that make the city unique.</p>
+          <p>This project involved us for months, giving us the opportunity to dive deeply into the stories and activities of Cosenza. It was a compelling experience that allowed us to discover and tell the story of the city through the eyes of its people.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/Frame_54_result_cb2c59b7b4.webp" alt="Cosmo - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/1048_ba7288cc70.webp" alt="Cosmo - 2" width="1920" height="2228" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/1042_930b15766a.webp" alt="Cosmo - 3" width="1920" height="1282" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/scritta_3159c0e791.webp" alt="Cosmo - 4" width="1400" height="1287" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/eb0947203440439_66976ae12360e_86499ac46a.webp" alt="Cosmo - 5" width="1200" height="821" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/1033bd203440439_66976ae1256eb_03798d6995.webp" alt="Cosmo - 6" width="1400" height="802" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/sedia_baea81b41a.webp" alt="Cosmo - 7" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/sciarpa_ac146a6047.jpg" alt="Cosmo - 8" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/e5d51d203440439_66976ae124d19_5515eb3ced.webp" alt="Cosmo - 9" width="1400" height="1092" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/Framep_d86ff28246.webp" alt="Cosmo - 10" width="1069" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/Frame_pp_e2521d8e5c.webp" alt="Cosmo - 11" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/1046_861b8f4daa.webp" alt="Cosmo - 12" width="1920" height="1354" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 13 확대"><img src="assets/1047_c299d5f93a.webp" alt="Cosmo - 13" width="1920" height="1444" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 14 확대"><img src="assets/Frame_67_cf6bf1ed7b.webp" alt="Cosmo - 14" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 6: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-06" class="project-card" data-categories="Editorial" data-industry="Public &amp; education" data-summary="Visual communication for prevention meetings.">
+        <button class="project-open" aria-label="Incontri sulla prevenzione delle malattie infettive 상세 보기">
+          <img src="assets/Frame_67_cf6bf1ed7b.webp" alt="Incontri sulla prevenzione delle malattie infettive" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Incontri sulla prevenzione delle malattie infettive</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Editorial / Public &amp; education<span class="card-description">Visual communication for prevention meetings.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Editorial</p>
+          <p>We designed the visual identity for the Infectious Disease Prevention Meetings, a project organized by AJS Connection within schools and correctional facilities across Sicily. A delicate context, in which visual communication had to translate scientific content and complex topics into a form that was accessible, clear, and capable of engaging different audiences.</p>
+          <p>The core of the project was the development of a visual imagery in which 3D and motion design become tools for communication and public education. We created three-dimensional elements inspired by viral and microbiological forms, transforming them into graphic presences able to convey the subject in a direct yet non-didactic way.</p>
+          <p>These 3D objects were not treated as simple illustrations, but as elements of a broader visual language: suspended, luminous, almost tactile forms designed to make visible what normally remains unseen. In this way, design took on a dual function: on one hand, attracting attention; on the other, helping people understand complex content through a strong, contemporary, and engaging aesthetic.</p>
+          <p>The result is a visual system that shows how graphic design can go beyond decoration and become a true tool for awareness, culture, and prevention.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/Frame_67_cf6bf1ed7b.webp" alt="Incontri sulla prevenzione delle malattie infettive - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/Frame_70_024a8e0c56.webp" alt="Incontri sulla prevenzione delle malattie infettive - 2" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/Frame_68_173082785f.webp" alt="Incontri sulla prevenzione delle malattie infettive - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/Etinvest_identity_14_5617ee9010.webp" alt="Incontri sulla prevenzione delle malattie infettive - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/Etinvest_identity_13_ef7f28eb04.webp" alt="Incontri sulla prevenzione delle malattie infettive - 5" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/Frame_62_fd64a2478f.webp" alt="Incontri sulla prevenzione delle malattie infettive - 6" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 7: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-07" class="project-card" data-categories="Branding" data-industry="Real estate &amp; interiors" data-summary="Identity for a real estate investment company.">
+        <button class="project-open" aria-label="Etinvest 상세 보기">
+          <img src="assets/Frame_62_fd64a2478f.webp" alt="Etinvest" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Etinvest</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding / Real estate &amp; interiors<span class="card-description">Identity for a real estate investment company.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding</p>
+          <p>We developed the visual identity for Etinvest, a Rome-based company operating in real estate investments, asset management, and short-term rentals. The project was designed to shape a brand able to communicate strategic vision, decisiveness, and a tailored approach for property owners looking to enhance the value of their assets.</p>
+          <p>The symbol is based on a precise reference: the chess knight, the strategic piece that moves differently from all the others. It becomes a metaphor for the way Etinvest reads the market and acts with agility, precision, and foresight.</p>
+          <p>Within the shape, a reflected E subtly emerges, becoming part of the structure rather than an added graphic sign. This principle guided the whole identity system: to create a visual language that is essential yet highly structured, where the mark could evolve into an architectural element, a visual pattern, and a spatial device.</p>
+          <p>We developed a branding system that blends photography, typography, and geometric structures, avoiding trend-driven solutions in favor of a more stable and lasting visual grammar. The result is an identity that balances professional solidity with a sense of freedom, communicating reliability while also suggesting the value of a management approach that gives back time, space, and possibilities to those who entrust their assets to Etinvest.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/Frame_62_fd64a2478f.webp" alt="Etinvest - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/1050_60e05dd026.webp" alt="Etinvest - 2" width="1920" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/1051_6ce5460ae2.webp" alt="Etinvest - 3" width="1920" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/Frame_63_fe8e63b1d9.webp" alt="Etinvest - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/1052_067737b0dd.webp" alt="Etinvest - 5" width="1920" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/1053_63a9a4a49e.webp" alt="Etinvest - 6" width="1920" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/Etinvest_identity_12_408a3eaaba.webp" alt="Etinvest - 7" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/Etinvest_identity_11_72a6efde52.webp" alt="Etinvest - 8" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/1055_a0ac14822a.webp" alt="Etinvest - 9" width="1920" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/Frame_66_b818f6d40a.webp" alt="Etinvest - 10" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/Frame_65_a113dc2c8b.webp" alt="Etinvest - 11" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/Frame_71_result_40d0807ab3.webp" alt="Etinvest - 12" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 8: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-08" class="project-card" data-categories="Branding" data-industry="Culture &amp; events" data-summary="Visual identity for a music festival.">
+        <button class="project-open" aria-label="Wratislavia Cantans 상세 보기">
+          <img src="assets/Frame_71_result_40d0807ab3.webp" alt="Wratislavia Cantans" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Wratislavia Cantans</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding / Culture &amp; events<span class="card-description">Visual identity for a music festival.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding</p>
+          <p>We developed the visual identity for Wratislavia Cantans 2021, the music festival held annually at the National Forum of Music in Wrocław, Poland. The 2021 edition was titled “Crossing Borders”, a theme deeply rooted in a specific historical moment marked by the global experience of the pandemic and by a profound redefinition of the very idea of boundaries.</p>
+          <p>The concept is based on the idea that borders can be perceived both as limits and as crossings. If during the pandemic the notion of boundaries appeared fragile, unstable, and suddenly universal, in music the crossing of borders has always carried a different meaning: exchange, growth, hybridization, and openness.</p>
+          <p>To translate this tension visually, we imagined sound waves moving through black lines of varying thickness, symbols of barriers, margins, and separation. Within the waves, color represents the force of art and music: an energy capable of dissolving limits, crossing them, and transforming them into possibility.</p>
+          <p>The graphic system is built on a strong contrast between structure and fluidity, between blockage and movement, between rigidity and vibration. The result is a visual identity that interprets “Crossing Borders” as a visual experience of tension, hope, and openness, restoring music to its role as a universal language able to overcome every distance.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/Frame_71_result_40d0807ab3.webp" alt="Wratislavia Cantans - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/artwork_5efb2f6dd4.webp" alt="Wratislavia Cantans - 2" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/poster_a3a9bdc448.webp" alt="Wratislavia Cantans - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/poster_stradale_6d8e4fc8fa.webp" alt="Wratislavia Cantans - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/6x3_edd9d91be6.webp" alt="Wratislavia Cantans - 5" width="1920" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/poster_musicista_47282b5a49.webp" alt="Wratislavia Cantans - 6" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/poster_busq_b2c76341e4.webp" alt="Wratislavia Cantans - 7" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/musicisti_8035405a95.webp" alt="Wratislavia Cantans - 8" width="1920" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/social_a982fabbb8.webp" alt="Wratislavia Cantans - 9" width="1920" height="1594" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/cover_d4ed900b57.jpg" alt="Wratislavia Cantans - 10" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 9: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-09" class="project-card" data-categories="Web Design" data-industry="Design &amp; typography" data-summary="Digital presentation of a contemporary typeface.">
+        <button class="project-open" aria-label="Stelvio Grotesk 상세 보기">
+          <img src="assets/cover_d4ed900b57.jpg" alt="Stelvio Grotesk" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Stelvio Grotesk</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Web Design / Design &amp; typography<span class="card-description">Digital presentation of a contemporary typeface.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Web Design</p>
+          <p>Stelvio Grotesk is a contemporary sans serif typeface born from the meeting of the rigorous tradition of classic Swiss grotesks and the sensibility of Italian typographic heritage. Designed for Studio K95, the font develops an essential, precise, and versatile language, conceived to perform across editorial contexts as well as brand identity, visual communication, and typographic composition.</p>
+          <p>The project stems from an in-depth study of the great historical grotesks, particularly Akzidenz Grotesk, Helvetica, and Univers, and positions itself within a cultural lineage where modernist clarity հանդիպ meets a more authorial and Mediterranean sensibility.</p>
+          <p>The inspiration is not only typographic but also conceptual: the site connects Stelvio Grotesk to the legacy of Massimo Vignelli’s Unigrid system and, more broadly, to the dialogue between Italian and Swiss visual culture that shaped a fundamental part of 20th-century design. Within this balance of order, function, and identity, the typeface takes its place: a rational sans serif, yet not neutral; rigorous, but capable of maintaining a distinctive and recognizable personality.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_d4ed900b57.jpg" alt="Stelvio Grotesk - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/artwork_1fbce97f31.webp" alt="Stelvio Grotesk - 2" width="1920" height="1306" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/Frame_41_1_34de393340.webp" alt="Stelvio Grotesk - 3" width="1920" height="1811" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/Frame_41_5ac46513fa.webp" alt="Stelvio Grotesk - 4" width="1920" height="1331" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/poster_3_7758b5e9d5.webp" alt="Stelvio Grotesk - 5" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/poster_a2a1f952a5.webp" alt="Stelvio Grotesk - 6" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/Frame_75_30f7d400f8.webp" alt="Stelvio Grotesk - 7" width="1920" height="1331" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/poster_4_59b7651cab.webp" alt="Stelvio Grotesk - 8" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/poster_1_3612af27c4.webp" alt="Stelvio Grotesk - 9" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/Frame_76_3ba38cf84a.webp" alt="Stelvio Grotesk - 10" width="1920" height="1331" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/Frame_78_19eeec6c6f.webp" alt="Stelvio Grotesk - 11" width="1920" height="1331" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/poster_5_351a08af60.webp" alt="Stelvio Grotesk - 12" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 13 확대"><img src="assets/poster_2_bdbcd9e9f2.webp" alt="Stelvio Grotesk - 13" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 14 확대"><img src="assets/OD_result_e11bf9e2e6.webp" alt="Stelvio Grotesk - 14" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 10: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-10" class="project-card" data-categories="Branding|Editorial" data-industry="Culture &amp; events" data-summary="Identity for a design festival.">
+        <button class="project-open" aria-label="Ortigia Design 상세 보기">
+          <img src="assets/OD_result_e11bf9e2e6.webp" alt="Ortigia Design" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Ortigia Design</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding · Editorial / Culture &amp; events<span class="card-description">Identity for a design festival.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding / Editorial</p>
+          <p>Ortigia Design is a design event that took place on Ortigia Island, Syracuse, Italy from 22 to 26 September 2021. The event involved some important design brands such as Bertone Design, Man To Design, San Lorenzo Yachts, architects and designers from all over the world. The event organisers asked us to design the identity of the first edition of the festival. The aim was to design a brand linked to the territory, but capable of conveying a sense of design.</p>
+          <p>Taking two simple geometric shapes, square and circle, as a model, we drew an O and a D full, initials of the words &quot;Ortigia&quot; and &quot;Design&quot;, joining them together to obtain a first simple symbol.</p>
+          <p>During the five days of the event, Ortigia became the meeting point of world design. That is why we turned the O into a globe, whose lines converge in the centre, it also appears as a 3D design object close to the concept of Optical Art. We wanted a symbol that would attract the public&#39;s attention, that would become strong and recognisable even if not accompanied by the logotype.</p>
+          <p>We chose to colour the O in cyan, to recall the colour of the sky and the sea, and the D in a warm yellow, for the colours of the island, whose architecture composed mainly of white stone actively interacts with the reflections of the sun. Finally, we slightly overlapped the two symbols, obtaining a chromatic and overprinting effect that characterised Italian graphics and design from the 1960s onwards.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/OD_result_e11bf9e2e6.webp" alt="Ortigia Design - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/poster_stradale_995c2ab5f9.webp" alt="Ortigia Design - 2" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/poster_6726025bab.webp" alt="Ortigia Design - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/poster_3_23fdf5735c.webp" alt="Ortigia Design - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/6x3_2_7208f33209.webp" alt="Ortigia Design - 5" width="1920" height="1346" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/poster_4_69be56b0a7.webp" alt="Ortigia Design - 6" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/poster_stradale_1_f7f9b4912a.webp" alt="Ortigia Design - 7" width="1200" height="1200" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/6x3_fa1e8f3a51.webp" alt="Ortigia Design - 8" width="1920" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/6x3_3_ad0034f6e8.webp" alt="Ortigia Design - 9" width="1920" height="1123" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/6x3_4_1def8f34f2.webp" alt="Ortigia Design - 10" width="1920" height="1123" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/poster_2_bcec9a0c3b.webp" alt="Ortigia Design - 11" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/poster_5_7c1e5e7b48.webp" alt="Ortigia Design - 12" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 13 확대"><img src="assets/6x3_5_aeb6f2f931.webp" alt="Ortigia Design - 13" width="1920" height="1123" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 14 확대"><img src="assets/Frame_414_a9532ec503.webp" alt="Ortigia Design - 14" width="1920" height="1263" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 15 확대"><img src="assets/signage_night_eef3901484.webp" alt="Ortigia Design - 15" width="1920" height="1266" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 16 확대"><img src="assets/smm_8a7307117e.webp" alt="Ortigia Design - 16" width="1920" height="1298" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 17 확대"><img src="assets/cover_6cc5e46bed.jpg" alt="Ortigia Design - 17" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 11: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-11" class="project-card" data-categories="Branding" data-industry="Culture &amp; events" data-summary="Visual identity for a cultural book presentation.">
+        <button class="project-open" aria-label="Massoneria and Fascismo 상세 보기">
+          <img src="assets/cover_6cc5e46bed.jpg" alt="Massoneria and Fascismo" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Massoneria and Fascismo</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding / Culture &amp; events<span class="card-description">Visual identity for a cultural book presentation.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding</p>
+          <p>For the presentation of “Freemasonry and Fascism” by Fulvio Conti, held in Catania on July 11, 2025, we designed a visual identity meant to accompany a cultural event with strong historical and symbolic weight. The project was born from the need to create a communication system able to go beyond simple information, shaping a graphic language consistent with the density of the subject matter.</p>
+          <p>The idea behind the project was to combine typographic rigor, bold colors, and symbolic references into a visual language able to evoke the complexity of historical memory without relying on illustrative or overly didactic solutions. The goal was to build a graphic presence that felt essential yet intense, capable of suggesting the weight of the content through balance, tension, and formal control.</p>
+          <p>The design was conceived as an extension of the subject itself: not as decoration, but as a tool of interpretation. In this way, graphic design becomes an active part of the narrative, guiding the audience into a visual imagination shaped by research, memory, and historical awareness. A project that confirms our vision of cultural communication: when design meets thought, it becomes storytelling.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_6cc5e46bed.jpg" alt="Massoneria and Fascismo - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/artwork_9d8e81d506.jpg" alt="Massoneria and Fascismo - 2" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/poster1_7b049502fe.jpg" alt="Massoneria and Fascismo - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/poster2_e1334623b4.jpg" alt="Massoneria and Fascismo - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/poster_stradale_87f94d5c45.jpg" alt="Massoneria and Fascismo - 5" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/poster_stradale2_3050c4092b.jpg" alt="Massoneria and Fascismo - 6" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/segnlibro_48edaa60be.jpg" alt="Massoneria and Fascismo - 7" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/premio_4b64c4b3f4.jpg" alt="Massoneria and Fascismo - 8" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/cover_result_844388a4d0.webp" alt="Massoneria and Fascismo - 9" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 12: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-12" class="project-card" data-categories="Type Design" data-industry="Design &amp; typography" data-summary="Expressive display typeface.">
+        <button class="project-open" aria-label="Herbert Typeface 상세 보기">
+          <img src="assets/cover_result_844388a4d0.webp" alt="Herbert Typeface" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Herbert Typeface</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Type Design / Design &amp; typography<span class="card-description">Expressive display typeface.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Type Design</p>
+          <p>Herbert is a display typeface designed by Danilo De Marco for Studio K95, born from a formal research on the relationship between elegance, contrast and the expressive power of letterforms. Its construction draws from the Didone tradition, reinterpreted through a sharp, contemporary and highly scenic visual language. Thin strokes and bold contrasts create a strong visual tension, making Herbert particularly suitable for headlines, posters, visual identities and impactful typographic compositions.</p>
+          <p>The project comes from the idea of treating typography not only as a functional tool, but as an autonomous visual matter. In Herbert, each letter becomes a graphic form capable of building rhythm, contrast and presence. The name is a tribute to Herb Lubalin, a key figure in the history of American graphic design, whose work showed how typography could move beyond simple readability and become language, image and composition.</p>
+          <p>Herbert follows this direction: an elegant and assertive display font, designed for projects where typography takes on a leading role. Its thin, vertical and strongly contrasted forms build a sophisticated visual identity, ideal for headlines, posters, editorial design and graphic systems where text does not simply support the image, but becomes the image itself.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_result_844388a4d0.webp" alt="Herbert Typeface - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/font_brochure_f7aba53913.webp" alt="Herbert Typeface - 2" width="1600" height="1088" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/AMTS_28_result_5d358d940d.webp" alt="Herbert Typeface - 3" width="1280" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/AMTS_29_result_8dc48487f8.webp" alt="Herbert Typeface - 4" width="1280" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/artwork_result_971905e9dc.webp" alt="Herbert Typeface - 5" width="1920" height="1658" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/typedesign_a_catania_2815f988ae.webp" alt="Herbert Typeface - 6" width="1600" height="983" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/Frame_41_result_b4af84d8ca.webp" alt="Herbert Typeface - 7" width="1600" height="1158" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/Frame_81_result_48ef37b74f.webp" alt="Herbert Typeface - 8" width="1600" height="1158" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/Herbert_font_specimen_2b45048348.webp" alt="Herbert Typeface - 9" width="1600" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/Type_design_catania_f3b83d157d.webp" alt="Herbert Typeface - 10" width="1600" height="1249" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/Marocco_18112fcea6.webp" alt="Herbert Typeface - 11" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 13: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-13" class="project-card" data-categories="Editorial" data-industry="Culture &amp; events" data-summary="Exhibition and photography book identity.">
+        <button class="project-open" aria-label="Salvo Canuti | Marocco 상세 보기">
+          <img src="assets/Marocco_18112fcea6.webp" alt="Salvo Canuti | Marocco" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Salvo Canuti | Marocco</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Editorial / Culture &amp; events<span class="card-description">Exhibition and photography book identity.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Editorial</p>
+          <p>We designed the visual identity for the exhibition and photo book “Morocco” by photographer Salvo Canuti, an editorial and visual project born from a journey through Morocco and built around images able to convey the strength of an ancient culture, rich in colors, atmospheres, and sensory impressions. The project involved the creation of a visual system able to support both the exhibition and editorial dimensions of the work, connecting photography, communication, and graphic structure.</p>
+          <p>The idea behind the project was to build a visual identity that would not simply present the book and the exhibition, but would evoke the very substance of the photographic reportage. For this reason, we selected some of the most powerful and evocative images from the book, identifying one main shot to become the central element of the communication.</p>
+          <p>This image was reworked in negative, transforming it into a visual sign able to suggest at once the language of photography, the act of taking a picture, and the depth of Salvo Canuti’s gaze. The result is an essential yet atmospheric graphic system, where photography is not merely displayed, but reinterpreted in order to strengthen its evocative power and build an identity that is coherent, intense, and recognizable.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/Marocco_18112fcea6.webp" alt="Salvo Canuti | Marocco - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/artwork_74d1777c76.webp" alt="Salvo Canuti | Marocco - 2" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/poster_677e56cb0a.webp" alt="Salvo Canuti | Marocco - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/poster_2_6de50feedc.webp" alt="Salvo Canuti | Marocco - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/poster_stradale_fb71d8ae52.webp" alt="Salvo Canuti | Marocco - 5" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/poster_1_3bc3ff3b74.webp" alt="Salvo Canuti | Marocco - 6" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/poster_3_3ea01080e2.webp" alt="Salvo Canuti | Marocco - 7" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/poster_stradale_1_0d069f9076.webp" alt="Salvo Canuti | Marocco - 8" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/poster_stradale_3_d9c9298423.webp" alt="Salvo Canuti | Marocco - 9" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/poster_stradale_4_afc7f0cb75.webp" alt="Salvo Canuti | Marocco - 10" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/poster_stradale_5_2b31760e00.webp" alt="Salvo Canuti | Marocco - 11" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/poster_stradale_6_ab35375934.webp" alt="Salvo Canuti | Marocco - 12" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 13 확대"><img src="assets/poster_stradale_7_067df93627.webp" alt="Salvo Canuti | Marocco - 13" width="1920" height="1171" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 14 확대"><img src="assets/cover_2951a37252.webp" alt="Salvo Canuti | Marocco - 14" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 14: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-14" class="project-card" data-categories="Branding|Editorial" data-industry="Culture &amp; events" data-summary="Visual identity for a theatre company.">
+        <button class="project-open" aria-label="Compagnia Nino Martoglio 상세 보기">
+          <img src="assets/cover_2951a37252.webp" alt="Compagnia Nino Martoglio" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Compagnia Nino Martoglio</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding · Editorial / Culture &amp; events<span class="card-description">Visual identity for a theatre company.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding / Editorial</p>
+          <p>The visual identity designed for Compagnia Teatrale Nino Martoglio emerges from a dialogue between memory and contemporary synthesis: the face of Nino Martoglio is transformed into an essential graphic sign, paired with the MN monogram inscribed within a circle, while illustrations, geometric shapes, typography, and color build a coherent and recognizable system capable of narrating the different theatre seasons while preserving continuity and character.</p>
+          <p>For the 2017–2018 season, we handled the restyling of the company’s visual identity and the graphic design of the entire seasonal communication. The new logo was developed through the reworking of Nino Martoglio’s face, vectorized and distilled into a distinctive visual sign, paired with the MN monogram placed inside a circle.</p>
+          <p>For the communication of the four productions in the season programme, we developed a visual language based on custom illustrations, designed to convey the atmosphere and character of each play. Onto these images, we overlaid a system of geometric shapes, especially circles and rectangles, used to organize information and create a clear, recognizable composition consistent with the brand identity.</p>
+          <p>For the 2018–2019 season, we continued the work developed in the previous edition, strengthening the visual identity of Compagnia Teatrale Nino Martoglio through a coherent evolution of the graphic system.</p>
+          <p>We retained the distinctive elements already introduced, the color palette, typographic structure, and the use of illustrations drawn from vintage books, while simplifying the editorial design to respond to broader production needs and a greater focus on printing costs.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_2951a37252.webp" alt="Compagnia Nino Martoglio - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/poster_93894b77f6.webp" alt="Compagnia Nino Martoglio - 2" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/poster_4_322560d964.webp" alt="Compagnia Nino Martoglio - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/artwork_db2eedccba.webp" alt="Compagnia Nino Martoglio - 4" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/poster_stradale_84b629c0b4.webp" alt="Compagnia Nino Martoglio - 5" width="1920" height="1980" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/poster_stradale_1_3d2b503149.webp" alt="Compagnia Nino Martoglio - 6" width="1920" height="1403" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/poster_1_af56083d78.webp" alt="Compagnia Nino Martoglio - 7" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/poster_5_631561c9dc.webp" alt="Compagnia Nino Martoglio - 8" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/poster_stradale_2_23b539c877.webp" alt="Compagnia Nino Martoglio - 9" width="1920" height="1403" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/poster_2_8b3c3d49f4.webp" alt="Compagnia Nino Martoglio - 10" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/poster_3_b06b8a1261.webp" alt="Compagnia Nino Martoglio - 11" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/cover_result_9dbc845c2b.webp" alt="Compagnia Nino Martoglio - 12" width="1179" height="1600" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 15: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-15" class="project-card" data-categories="Web Design" data-industry="Real estate &amp; interiors" data-summary="Custom website for a furniture showroom.">
+        <button class="project-open" aria-label="Casa Comfort Arreda 상세 보기">
+          <img src="assets/cover_result_9dbc845c2b.webp" alt="Casa Comfort Arreda" width="1179" height="1600" loading="lazy">
+          <span class="card-caption"><span class="project-title">Casa Comfort Arreda</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Web Design / Real estate &amp; interiors<span class="card-description">Custom website for a furniture showroom.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Web Design</p>
+          <p>Casa Comfort Arreda is a furniture showroom in Catania specializing in home interiors, from living areas to bedrooms, from kitchens to furnishing accessories. To present its offer in a clearer, more elegant and contemporary way, we designed and developed a custom showcase website, created to display products, brands, promotions and services through a fluid and engaging digital experience.</p>
+          <p>The project was born from the need to turn the website into a more evolved presentation tool than a simple online catalogue. The aim was to create a journey capable of guiding potential customers through the Casa Comfort Arreda world: not just furniture and accessories, but interiors, living solutions, selected brands and services designed to support every stage of the decision-making process. For this WordPress-based website, we developed a custom theme with a strong focus on interaction and the use of modern technologies. Every animation was designed to guide the eye, enhance the content and make the exploration of each section feel more natural. Movement is not treated as mere decoration, but as part of the narrative: it helps users find their way, discover the categories and perceive the contemporary character of the showroom.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_result_9dbc845c2b.webp" alt="Casa Comfort Arreda - 1" width="1179" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/3_result_4c7ffa19a9.webp" alt="Casa Comfort Arreda - 2" width="1600" height="900" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/5a_result_0b29592c8a.webp" alt="Casa Comfort Arreda - 3" width="1600" height="900" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/5b_result_676df64c7a.webp" alt="Casa Comfort Arreda - 4" width="1600" height="900" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/6b_result_ecac6ed29a.webp" alt="Casa Comfort Arreda - 5" width="1600" height="1086" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/7a_result_044121b17b.webp" alt="Casa Comfort Arreda - 6" width="1280" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/7c_result_9b5cf42706.webp" alt="Casa Comfort Arreda - 7" width="1280" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/cover_f3fc78436b.webp" alt="Casa Comfort Arreda - 8" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 16: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-16" class="project-card" data-categories="Web Design" data-industry="Design &amp; typography" data-summary="Experimental digital design case study.">
+        <button class="project-open" aria-label="Light in the Darkness 상세 보기">
+          <img src="assets/cover_f3fc78436b.webp" alt="Light in the Darkness" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Light in the Darkness</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Web Design / Design &amp; typography<span class="card-description">Experimental digital design case study.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Web Design</p>
+          <p>Light in the Darkness is a digital design case study that explores the relationship between light, darkness, and human perception through code, artificial intelligence, and visual culture. A project that combines graphic experimentation and digital interaction into an immersive experience designed to exist both online and in the physical dimension of print.</p>
+          <p>Born from the intersection of AI, visual design, and front-end development, the project takes shape as a series of ten posters inspired by horror cinema and the unsettling language of cult films, turning the image into an ambiguous, unstable territory open to multiple layers of interpretation.</p>
+          <p>At the core of the project is the duality of perception: each poster is designed to contain two images, two tensions, two opposing meanings—good and evil, light and shadow, visible and hidden. Through a red or blue filter, physical or digital, the image shifts and reveals its complementary side.</p>
+          <p>On the website, developed in Vue and Nuxt, this principle becomes an interactive experience: the cursor turns into a filter, and the interface guides the user through a visual narrative in constant transformation. In this way, the project also becomes an exploration of UI and UX design, where aesthetics, behavior, and code coexist in balance.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_f3fc78436b.webp" alt="Light in the Darkness - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/Light_in_the_Darkness_UI_11_b97a405a47.webp" alt="Light in the Darkness - 2" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/4_d041c75c26.webp" alt="Light in the Darkness - 3" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/5_B_57083a45e1.webp" alt="Light in the Darkness - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/5_C_ebff1509b1.webp" alt="Light in the Darkness - 5" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/cover_result_a4dd376436.webp" alt="Light in the Darkness - 6" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 17: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-17" class="project-card" data-categories="Branding" data-industry="Culture &amp; events" data-summary="Visual system for a musical comedy.">
+        <button class="project-open" aria-label="Bohemian Rhapsody 상세 보기">
+          <img src="assets/cover_result_a4dd376436.webp" alt="Bohemian Rhapsody" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Bohemian Rhapsody</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding / Culture &amp; events<span class="card-description">Visual system for a musical comedy.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding</p>
+          <p>The theatre company Tutto Esaurito entrusted us with the creation of the visual world of Bohemian Rhapsody, a musical comedy set in a dystopian future where a group of rebels attempts to rewrite the rules through the music of Queen. We developed a visual system capable of translating this narrative tension into a clear, recognizable, and consistent language across all levels of communication.</p>
+          <p>The project is built around a fracture: oppression and rebirth, control and freedom, imposed order and creative impulse. This duality takes shape through a vertical visual landscape: purple slips into red, growing denser until it becomes smoke, ruins and burning matter. It is the sign of a world consuming itself, rigidly controlled yet already collapsing. Above, the space opens up. The logo emerges among the clouds like a threshold, a passage towards possibility: from a closed system to an open space, from imposed silence to a voice returning to existence. The identity becomes a coherent narrative system, applied across posters, flyers, programme booklets and merchandising.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_result_a4dd376436.webp" alt="Bohemian Rhapsody - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/artwork_result_10981f016d.webp" alt="Bohemian Rhapsody - 2" width="1920" height="1306" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/AMTS_27_result_4e840dd778.webp" alt="Bohemian Rhapsody - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/artwork_1_result_81eb1b6c35.webp" alt="Bohemian Rhapsody - 4" width="1920" height="1306" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/AMTS_20_result_6df743e308.webp" alt="Bohemian Rhapsody - 5" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/AMTS_22_result_4adb12760f.webp" alt="Bohemian Rhapsody - 6" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/cover_result_c45847d45a.webp" alt="Bohemian Rhapsody - 7" width="1179" height="1600" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 18: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-18" class="project-card" data-categories="Type Design" data-industry="Design &amp; typography" data-summary="High-contrast display typeface.">
+        <button class="project-open" aria-label="July 01 | Typeface 상세 보기">
+          <img src="assets/cover_result_c45847d45a.webp" alt="July 01 | Typeface" width="1179" height="1600" loading="lazy">
+          <span class="card-caption"><span class="project-title">July 01 | Typeface</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Type Design / Design &amp; typography<span class="card-description">High-contrast display typeface.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Type Design</p>
+          <p>July 01 is a display typeface with an elegant and assertive visual language, born from the meeting point between vintage references and contemporary sensibility. Its high-contrast structure recalls the Bodonian tradition, while reinterpreting it through more graphic, irregular and distinctive forms. The result is a typeface designed to give visual strength to headlines, covers, posters, magazines, websites and typographic compositions where letterforms become the main visual element.</p>
+          <p>The concept behind July 01 is built around contrast: between classic and modern, typographic rigor and expressive character, formal elegance and graphic impact.</p>
+          <p>Vertical and horizontal strokes interact through strong differences in weight, creating a visual tension that places the font close to the Bodonian family. Some letters have a more condensed structure, while others open up with wider proportions, generating a deliberately dynamic typographic rhythm.</p>
+          <p>July 01 is mainly conceived as a graphic font. It is not designed for long texts or very small sizes, but for contexts where typography needs presence, recognizability and narrative strength: headlines, visual identities, artwork, editorial design and high-impact digital layouts.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_result_c45847d45a.webp" alt="July 01 | Typeface - 1" width="1179" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/artwork_result_fdda8068fb.webp" alt="July 01 | Typeface - 2" width="1600" height="1088" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/AMTS_30_result_1e4fa46ea8.webp" alt="July 01 | Typeface - 3" width="1280" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/AMTS_31_result_353912b151.webp" alt="July 01 | Typeface - 4" width="1280" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/artwork_1_result_dde0c6a37a.webp" alt="July 01 | Typeface - 5" width="1600" height="917" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/artwork_2_result_e03e5b3b2a.webp" alt="July 01 | Typeface - 6" width="1600" height="1149" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/Frame_82_result_8805864269.webp" alt="July 01 | Typeface - 7" width="1600" height="1158" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/AMTS_33_result_1f266c4a29.webp" alt="July 01 | Typeface - 8" width="1280" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/AMTS_32_result_87ec9ecef9.webp" alt="July 01 | Typeface - 9" width="1280" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/July_type_design_13a6a86a72.webp" alt="July 01 | Typeface - 10" width="1600" height="1178" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/July_font_design_31b0b0a919.webp" alt="July 01 | Typeface - 11" width="1600" height="823" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/Frame_41_result_a4975c56f7.webp" alt="July 01 | Typeface - 12" width="1121" height="1600" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 13 확대"><img src="assets/cover_feff9a3847.webp" alt="July 01 | Typeface - 13" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 19: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-19" class="project-card" data-categories="Branding|Packaging" data-industry="Mobility &amp; transport" data-summary="Identity and packaging for automotive accessories.">
+        <button class="project-open" aria-label="AL Rappresentanze 상세 보기">
+          <img src="assets/cover_feff9a3847.webp" alt="AL Rappresentanze" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">AL Rappresentanze</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Branding · Packaging / Mobility &amp; transport<span class="card-description">Identity and packaging for automotive accessories.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Branding / Packaging</p>
+          <p>AL Rappresentanze is an Italian company founded in 2005, specializing in the production and distribution of spare parts and accessories for cars and motorcycles. Over the years, the company has developed its offer through three sub-brands sharing the AL suffix: AL Car, AL Helmets, and AL Batteries.</p>
+          <p>The client asked us to develop a rebranding project capable of modernizing the existing identity, taking the brand beyond the Italian market and making it more competitive on an international level.</p>
+          <p>The previous logo, built mainly around the AL monogram and the Rappresentanze logotype, relied on an outdated visual language filled with 3D effects and decorative elements. This affected its readability at smaller sizes and made its application across products and packaging more difficult, especially due to the lack of effective positive and negative versions.</p>
+          <p>Our work focused on creating a more essential, contemporary, and versatile identity, able to give the brand greater authority, recognizability, and visual consistency across every touchpoint.</p>
+          <p>For the packaging system, we developed an approach that could remain coherent with the brand identity while introducing a flexible structure, easily adaptable across different product lines.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/cover_feff9a3847.webp" alt="AL Rappresentanze - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/artwork_1123f5ea95.webp" alt="AL Rappresentanze - 2" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/poster_3_da19d2ca1c.webp" alt="AL Rappresentanze - 3" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/poster_4836a26dfe.webp" alt="AL Rappresentanze - 4" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/artwork_1_e893eaa3ae.webp" alt="AL Rappresentanze - 5" width="1920" height="1080" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/artwork_2_e8de1d08e9.webp" alt="AL Rappresentanze - 6" width="1920" height="1277" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/poster_1_b198ef249f.webp" alt="AL Rappresentanze - 7" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 8 확대"><img src="assets/poster_4_3934359df7.webp" alt="AL Rappresentanze - 8" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 9 확대"><img src="assets/artwork_3_67ef6e8b93.webp" alt="AL Rappresentanze - 9" width="1920" height="1277" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 10 확대"><img src="assets/poster_2_af8f5ad055.webp" alt="AL Rappresentanze - 10" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 11 확대"><img src="assets/poster_5_2be8be1377.webp" alt="AL Rappresentanze - 11" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 12 확대"><img src="assets/artwork_4_56b46d4173.webp" alt="AL Rappresentanze - 12" width="1920" height="1277" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 13 확대"><img src="assets/artwork_5_c343dbc20e.webp" alt="AL Rappresentanze - 13" width="1920" height="1277" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 14 확대"><img src="assets/artwork_6_296832128d.webp" alt="AL Rappresentanze - 14" width="1920" height="1277" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 15 확대"><img src="assets/artwork_7_2a0417c15c.webp" alt="AL Rappresentanze - 15" width="1920" height="1277" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 16 확대"><img src="assets/fantoni_result_c327b5af5b.webp" alt="AL Rappresentanze - 16" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+
+      <!-- 작품 20: 제목·분류·설명·사진은 이 article 안에서 수정합니다. -->
+      <article id="project-20" class="project-card" data-categories="Web Design" data-industry="Real estate &amp; interiors" data-summary="Website for an interior solutions agency.">
+        <button class="project-open" aria-label="Agenzia Progetta / Fantoni 상세 보기">
+          <img src="assets/fantoni_result_c327b5af5b.webp" alt="Agenzia Progetta / Fantoni" width="1000" height="1357" loading="lazy">
+          <span class="card-caption"><span class="project-title">Agenzia Progetta / Fantoni</span><span aria-hidden="true">↗</span></span>
+        <span class="card-meta">Web Design / Real estate &amp; interiors<span class="card-description">Website for an interior solutions agency.</span></span>
+        </button>
+        <!-- template 안의 내용은 상세 창을 열 때 복사합니다. 숨은 사진은 미리 다운로드하지 않습니다. -->
+        <template class="project-content">
+          <p class="project-category">Web Design</p>
+          <p>Agenzia Progetta is a company specialized in the design and supply of Fantoni solutions for offices, public spaces and high-performance environments. To communicate its expertise and the technical value of the products it represents, we designed and developed a custom website capable of presenting the agency’s identity, Fantoni collections, completed projects and main areas of intervention.</p>
+          <p>The project was born from the need to turn the website into a digital tool capable of expressing Agenzia Progetta’s technical expertise and design culture. The goal was not to create a simple institutional website, but a clear, dynamic and functional platform designed to guide architects, companies and clients through Fantoni solutions and the services offered by the agency. The structure organizes technical content, images, product categories and completed projects into a fluid and easily navigable experience. The theme was developed from scratch, with custom code and a strong focus on interaction.</p>
+          <p>Animations, transitions and scroll movements guide the user through the navigation, enhancing the content without making the experience feel heavy. The result is an immersive and structured website, designed to position Agenzia Progetta as a Fantoni reference point in Catania and Eastern Sicily.</p>
+          <div class="detail-images">
+            <button class="image-open" aria-label="이미지 1 확대"><img src="assets/fantoni_result_c327b5af5b.webp" alt="Agenzia Progetta / Fantoni - 1" width="1000" height="1357" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 2 확대"><img src="assets/3_result_2b34a44599.webp" alt="Agenzia Progetta / Fantoni - 2" width="1600" height="900" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 3 확대"><img src="assets/5a_result_fc8d00a3c7.webp" alt="Agenzia Progetta / Fantoni - 3" width="1600" height="900" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 4 확대"><img src="assets/5b_result_e846a775a8.webp" alt="Agenzia Progetta / Fantoni - 4" width="1600" height="900" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 5 확대"><img src="assets/7a_result_5390b8b5bf.webp" alt="Agenzia Progetta / Fantoni - 5" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 6 확대"><img src="assets/7c_result_272bc07539.webp" alt="Agenzia Progetta / Fantoni - 6" width="1080" height="1350" loading="lazy"></button>
+            <button class="image-open" aria-label="이미지 7 확대"><img src="assets/cover_9f63b925ac.webp" alt="Agenzia Progetta / Fantoni - 7" width="1000" height="1357" loading="lazy"></button>
+          </div>
+        </template>
+      </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© 2026 / K95 is a brand of Arti Grafiche Leonardi</span><a href="https://k95.it/en" target="_blank" rel="noreferrer">Original K95 website ↗</a><p>This local study site uses no analytics or advertising scripts.</p></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-window"><div class="dialog-toolbar"><span id="dialog-category">PROJECT</span><button id="close-project" class="glass">× CLOSE</button></div><h2 id="dialog-title"></h2><div id="dialog-content"></div><button id="next-project" class="next-project">Next project ↗</button></div>
+  </dialog>
+  <!-- 상세 창 위에서 사진 한 장을 확대하는 창입니다. -->
+  <dialog id="image-dialog" aria-label="Enlarged image"><button id="close-image" class="glass">× CLOSE</button><img id="large-image" alt=""></dialog>
+  <noscript><p class="noscript-note">JavaScript를 켜면 메뉴·필터·3D 기능을 사용할 수 있습니다.</p></noscript>
+</body>
+</html>
