@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Studio K95 - brand, digital and type design. A simple multi-page study website.">
+  <meta name="theme-color" content="#1500e1">
+  <title>Contact - K95</title>
+  <link rel="icon" href="assets/Logo_286f9ecac6.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- three라는 이름을 assets 안의 실제 라이브러리 파일로 연결합니다. -->
+  <script type="importmap">{"imports":{"three":"./assets/three/three.module.js"}}</script>
+  <script type="module" src="script.js"></script>
+</head>
+
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- 공통 메뉴: href에 다른 HTML 파일의 이름을 적습니다. -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="K95 home">
+      <img src="assets/Logo_286f9ecac6.svg" alt="K95" width="95" height="32" ></a>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="works.html">All Works</a><a href="services.html">Services</a>
+      <a href="studio.html">Studio</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <button id="menu-button" class="glass" aria-controls="main-nav" aria-expanded="false">• MENU</button>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="contact" class="content-section contact-section">
+      <p class="eyebrow">Let’s make something meaningful</p>
+      <h1 class="large-title">Contact</h1>
+<p class="lead-copy">Tell us about your idea. You don’t need a finished brief.</p><p class="study-note">Study prototype — this form does not send or store your personal information.</p><form id="project-form" class="project-form"><fieldset><legend>01 / What are you looking for?</legend><div class="service-options"><label><input type="checkbox" name="service" value="Branding"><span>Branding</span></label><label><input type="checkbox" name="service" value="Packaging"><span>Packaging</span></label><label><input type="checkbox" name="service" value="Event Design"><span>Event Design</span></label><label><input type="checkbox" name="service" value="UI / UX Design"><span>UI / UX Design</span></label><label><input type="checkbox" name="service" value="Editorial Design"><span>Editorial Design</span></label><label><input type="checkbox" name="service" value="Type Design"><span>Type Design</span></label><label><input type="checkbox" name="service" value="Social Media"><span>Social Media</span></label><label><input type="checkbox" name="service" value="Copywriting"><span>Copywriting</span></label><label><input type="checkbox" name="service" value="Not sure yet"><span>Not sure yet</span></label></div></fieldset><div class="form-grid"><label>02 / Budget (optional)<select name="budget"><option>Not decided yet</option><option>Budget available</option><option>Request a quotation</option></select></label><label>03 / Timeline (optional)<select name="timeline"><option>Not decided yet</option><option>Within 1 month</option><option>1–3 months</option><option>3 months or more</option></select></label><label class="full">04 / Project description *<textarea name="description" required rows="5" placeholder="Goals, ideas and challenges"></textarea></label><label>05 / Name *<input name="name" autocomplete="name" required></label><label>06 / Company (optional)<input name="company" autocomplete="organization"></label><label>07 / Email *<input name="email" type="email" autocomplete="email" required></label><label>08 / Reference URL (optional)<input name="reference" type="url" placeholder="https://"></label></div><button class="action-link" type="submit" disabled>Preview inquiry ↗</button><div id="inquiry-result" hidden role="status"><p>Preview only — nothing has been sent.</p><pre id="inquiry-preview"></pre><button type="button" id="copy-inquiry" class="glass">Copy inquiry</button><span id="copy-status" role="status"></span></div></form><h2 class="section-title">Prefer email?</h2>      <a class="contact-email" href="mailto:info@k95.it">info@k95.it ↗</a>
+      <address>Via Vittorio Emanuele II, 140<br>Catania, Italia</address>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 / K95 is a brand of Arti Grafiche Leonardi</span>
+    <a href="https://k95.it/en" target="_blank" rel="noreferrer">Original K95 website ↗</a>
+    <p>This local study site uses no analytics or advertising scripts.</p>
+  </footer>
+  
+  <noscript>
+    <p class="noscript-note">JavaScript를 켜면 메뉴·필터·3D 기능을 사용할 수 있습니다.</p>
+  </noscript>
+</body>
+</html>

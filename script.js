@@ -99,7 +99,7 @@ function openProject(card) {
   dialogContent.prepend(meta);
   const related=document.createElement('div');related.className='detail-actions';
   const category=card.dataset.categories.split('|')[0]; const service=category==='Web Design'?'UI / UX Design':category==='Editorial'?'Editorial Design':category;
-  for(const [label,href] of [['Related works ↗','works.html?category='+encodeURIComponent(category)],['Explore services ↗','services.html'],['Start a similar project ↗','contact.html?service='+encodeURIComponent(service)]]){const link=document.createElement('a');link.className='action-link';link.textContent=label;link.href=href;related.append(link);}
+  for(const [label,href] of [['Related works ↗','works.html?category='+encodeURIComponent(category)],['Explore services ↗','studio.html#services'],['Start a similar project ↗','contact.html?service='+encodeURIComponent(service)]]){const link=document.createElement('a');link.className='action-link';link.textContent=label;link.href=href;related.append(link);}
   dialogContent.append(related);
   if (!projectDialog.open) projectDialog.showModal();
   document.body.classList.add("dialog-open");
@@ -433,3 +433,11 @@ document.querySelectorAll('#main-nav a, .contact-email').forEach(link=>{
   [...label.toUpperCase()].forEach((c,i)=>{const ch=document.createElement('span');ch.className='rolling-char';ch.style.setProperty('--i',i);for(let j=0;j<2;j++){const layer=document.createElement('span');layer.textContent=c===' '?'\u00a0':c;ch.append(layer);}rolling.append(ch);});
   link.replaceChildren(rolling);
 });
+
+// Studio and Services share a document; keep navigation state in sync with deep links.
+if(document.body.dataset.page==='studio'){
+ const syncStudioNav=()=>{const service=location.hash==='#services'||location.hash.startsWith('#service-');
+ for(const a of navigation.querySelectorAll('a')){if(a.getAttribute('href')==='studio.html#services'||a.getAttribute('href')==='studio.html'){const active=service===(a.getAttribute('href')==='studio.html#services');if(active)a.setAttribute('aria-current',service?'location':'page');else a.removeAttribute('aria-current');}}
+ if(location.hash.startsWith('#service-')){const detail=document.getElementById(location.hash.slice(1));if(detail?.tagName==='DETAILS'){detail.open=true;detail.scrollIntoView({block:'start'});}}};
+ window.addEventListener('hashchange',syncStudioNav);syncStudioNav();
+}

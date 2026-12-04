@@ -10,3 +10,6 @@ K95 REDESIGN — Interaction Restoration V2
 - 원본 Three.js, 이미지, 폰트 유지. 문의 폼은 실제 전송하지 않는 시연용.
 - 터치 및 모션 감소 환경에서 커서/롤링 간소화.
 검수: JS 문법 및 HTML 자산 경로 검사. Chromium 탐색은 실행 환경 정책(ERR_BLOCKED_BY_ADMINISTRATOR)으로 차단되어 실제 브라우저 동작은 확인하지 못했습니다.
+
+V3 — Studio / Services integrated
+Services navigation opens studio.html#services. services.html is retained as a compatibility redirect, not duplicate content. The accordion, related work and inquiry links, proposed workflow and FAQ were moved from the previous Services page. Studio content covers all main official sections, all 46 listed awards and five team profiles. Additional official copy is summarized. External footer features not implemented locally link to the official source. Source: https://k95.it/en/studio (2026-12-04). No changes to gallery or intro scripts.
