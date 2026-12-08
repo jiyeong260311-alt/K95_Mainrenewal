@@ -43,37 +43,16 @@ document.addEventListener("keydown", event => {
 // 3. 필터: 선택한 분류가 없는 작품은 hidden으로 숨깁니다.
 const filterButtons = document.querySelectorAll("[data-filter]");
 const params = new URLSearchParams(location.search);
-const industryFilter = document.querySelector('#industry-filter');
-const workSearch = document.querySelector('#work-search');
 let activeCategory = [...filterButtons].some(b=>b.dataset.filter===params.get('category')) ? params.get('category') : 'All';
 function applyFilters() {
   if (!projectGrid) return;
-  const industry = industryFilter.value;
-  const query = workSearch.value.trim().toLowerCase();
-  let count = 0;
-  for (const card of cards) {
-    const match = (activeCategory==='All'||card.dataset.categories.split('|').includes(activeCategory)) && (industry==='All'||card.dataset.industry===industry) && `${card.querySelector('.project-title').textContent} ${card.dataset.categories} ${card.dataset.industry} ${card.dataset.summary}`.toLowerCase().includes(query);
-    card.hidden = !match; if(match) count++;
-  }
-  filterButtons.forEach(b=>{ const active=b.dataset.filter===activeCategory; b.classList.toggle('is-active',active); b.setAttribute('aria-pressed',String(active)); });
-  document.querySelector('#filter-toggle').textContent = `Filter · ${activeCategory} (${count})`;
+  let count=0;
+  for(const card of cards){ const match=activeCategory==='All'||card.dataset.categories.split('|').includes(activeCategory); card.hidden=!match; if(match)count++; }
+  filterButtons.forEach(b=>{const active=b.dataset.filter===activeCategory;b.classList.toggle('is-active',active);b.setAttribute('aria-pressed',String(active));});
   document.querySelector('#filter-result').textContent=`${count} / ${cards.length} projects`;
   document.querySelector('#no-projects').hidden=count!==0;
 }
-if(projectGrid){
-  const dock=document.querySelector('.filter-dock'), panel=document.querySelector('#filters'), toggle=document.querySelector('#filter-toggle');
-  function setFilterOpen(open,focus=false){panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(focus)(open?document.querySelector('#filter-close'):toggle).focus({preventScroll:true});}
-  toggle.addEventListener('click',()=>setFilterOpen(panel.hidden,true));
-  document.querySelector('#filter-close').addEventListener('click',()=>setFilterOpen(false,true));
-  filterButtons.forEach(b=>b.addEventListener('click',()=>setFilterOpen(false,true)));
-  document.addEventListener('pointerdown',e=>{if(!dock.contains(e.target))setFilterOpen(false);});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden)setFilterOpen(false,true);});
-  if([...industryFilter.options].some(o=>o.value===params.get('industry'))) industryFilter.value=params.get('industry');
-  filterButtons.forEach(b=>b.addEventListener('click',()=>{activeCategory=b.dataset.filter;applyFilters();}));
-  industryFilter.addEventListener('change',applyFilters); workSearch.addEventListener('input',applyFilters);
-  document.querySelector('#reset-filters').addEventListener('click',()=>{activeCategory='All';industryFilter.value='All';workSearch.value='';applyFilters();});
-  applyFilters();
-}
+if(projectGrid){filterButtons.forEach(b=>b.addEventListener('click',()=>{activeCategory=b.dataset.filter;applyFilters();}));applyFilters();}
 
 // Grid / List도 HTML을 다시 만들지 않고 CSS 클래스만 바꿉니다.
 const viewButtons = document.querySelectorAll("[data-view]");
@@ -97,16 +76,25 @@ function openProject(card) {
     const item=document.createElement('div'); const title=document.createElement('small');title.textContent=label; const text=document.createElement('p');text.textContent=value;item.append(title,text);meta.append(item);
   }
   dialogContent.prepend(meta);
-  const related=document.createElement('div');related.className='detail-actions';
-  const category=card.dataset.categories.split('|')[0]; const service=category==='Web Design'?'UI / UX Design':category==='Editorial'?'Editorial Design':category;
-  for(const [label,href] of [['Related works ↗','works.html?category='+encodeURIComponent(category)],['Explore services ↗','studio.html#services'],['Start a similar project ↗','contact.html?service='+encodeURIComponent(service)]]){const link=document.createElement('a');link.className='action-link';link.textContent=label;link.href=href;related.append(link);}
-  dialogContent.append(related);
+  const category=card.dataset.categories.split('|')[0];
+  const service=category;
+  const inquiry='contact.html?service='+encodeURIComponent(service);
+  const related=document.createElement('section');related.className='project-cta';
+  const label=document.createElement('p');label.className='eyebrow';label.textContent='Have something similar in mind?';
+  const title=document.createElement('h3');title.textContent='Let’s create something meaningful.';
+  const actions=document.createElement('div');actions.className='detail-actions';
+  for(const [text,href] of [['Related Works ↗','works.html?category='+encodeURIComponent(category)],['Start a Project ↗',inquiry]]){const link=document.createElement('a');link.className='action-link'+(href===inquiry?' primary-action':'');link.textContent=text;link.href=href;actions.append(link);}
+  related.append(label,title,actions);dialogContent.append(related);
+  const quick=document.querySelector('#quick-inquiry');quick.href=inquiry;quick.hidden=true;
   if (!projectDialog.open) projectDialog.showModal();
   document.body.classList.add("dialog-open");
-  projectDialog.scrollTop = 0;
+  projectDialog.scrollTo({top:0,behavior:"instant"});
 }
 // works.html에만 상세 창이 있으므로, 있을 때만 이벤트를 연결합니다.
 if (projectDialog) {
+  const quick=document.createElement('a');quick.id='quick-inquiry';quick.className='quick-inquiry glass';quick.textContent='Start a Project ↗';quick.hidden=true;projectDialog.append(quick);
+  projectDialog.addEventListener('scroll',()=>{const end=dialogContent.querySelector('.project-cta');if(!end)return;quick.hidden=projectDialog.scrollTop<Math.min(400,projectDialog.clientHeight*.45)||end.getBoundingClientRect().top<projectDialog.getBoundingClientRect().bottom-60;},{passive:true});
+
   cards.forEach(card => {
     card.querySelector(".project-open").addEventListener("click", () => openProject(card));
   });
@@ -399,7 +387,8 @@ if (gallery) startGallery().catch(error => {
 const inquiryForm=document.querySelector('#project-form');
 if(inquiryForm){
  inquiryForm.querySelector('button[type=submit]').disabled=false;
- const selectedService=params.get('service');
+ const rawService=params.get('service');
+ const selectedService=({'UI / UX Design':'Web Design','Editorial Design':'Editorial'})[rawService]||rawService;
  for(const input of inquiryForm.querySelectorAll('[name=service]')) input.checked=input.value===selectedService;
  inquiryForm.addEventListener('submit',event=>{
   event.preventDefault(); const data=new FormData(inquiryForm);
@@ -434,10 +423,8 @@ document.querySelectorAll('#main-nav a, .contact-email').forEach(link=>{
   link.replaceChildren(rolling);
 });
 
-// Studio and Services share a document; keep navigation state in sync with deep links.
-if(document.body.dataset.page==='studio'){
- const syncStudioNav=()=>{const service=location.hash==='#services'||location.hash.startsWith('#service-');
- for(const a of navigation.querySelectorAll('a')){if(a.getAttribute('href')==='studio.html#services'||a.getAttribute('href')==='studio.html'){const active=service===(a.getAttribute('href')==='studio.html#services');if(active)a.setAttribute('aria-current',service?'location':'page');else a.removeAttribute('aria-current');}}
- if(location.hash.startsWith('#service-')){const detail=document.getElementById(location.hash.slice(1));if(detail?.tagName==='DETAILS'){detail.open=true;detail.scrollIntoView({block:'start'});}}};
- window.addEventListener('hashchange',syncStudioNav);syncStudioNav();
+// Open a linked service on the independent Services page.
+if(document.body.dataset.page==='services'){
+ const openLinkedService=()=>{const detail=document.getElementById(location.hash.slice(1));if(detail){detail.scrollIntoView({block:'start'});}};
+ window.addEventListener('hashchange',openLinkedService);openLinkedService();
 }

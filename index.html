@@ -9,6 +9,7 @@
   <title>K95 - Brand & Digital Design Studio</title>
   <link rel="icon" href="assets/Logo_286f9ecac6.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="intro.css">
 
   <!-- three라는 이름을 assets 안의 실제 라이브러리 파일로 연결합니다. -->
   <script type="importmap">{"imports":{"three":"./assets/three/three.module.js"}}</script>
@@ -16,10 +17,16 @@
 </head>
 
 <body data-page="home">
-  <dialog id="brand-intro" aria-label="K95 introduction">
+  <dialog id="brand-intro" aria-label="K95 introduction: We don’t just design. We define attitudes.">
     <img class="intro-logo" src="assets/Logo_286f9ecac6.svg" alt="K95">
-    <div class="intro-message"><p>We don’t just design.</p><p>We define attitudes.</p><small>Graphic design &amp; communication studio</small></div>
-    <div class="intro-bottom"><span id="intro-status" role="status">Preparing gallery…</span><button id="intro-skip" class="glass" autofocus>Skip ↗</button><progress id="intro-progress" max="1" aria-label="Gallery assets loaded"></progress></div>
+    <div class="kinetic-stage" aria-hidden="true">
+      <div class="kinetic-scene" data-scene="0"><span class="kinetic-line">WE</span></div>
+      <div class="kinetic-scene" data-scene="1"><span class="kinetic-line">DON’T JUST</span><span class="kinetic-line">DESIGN.</span></div>
+      <div class="kinetic-scene" data-scene="2"><span class="kinetic-line">WE</span><span class="kinetic-line">DEFINE</span></div>
+      <div class="kinetic-scene" data-scene="3"><span class="kinetic-line">ATTITUDES.</span></div>
+      <div class="kinetic-scene" data-scene="4"><span class="kinetic-line">WE DON’T JUST DESIGN.</span><span class="kinetic-line">WE DEFINE ATTITUDES.</span></div>
+    </div>
+    <div class="intro-bottom"><span id="intro-status" role="status">Preparing gallery…</span><button id="intro-skip" class="glass" autofocus>Skip ↗</button><progress id="intro-progress" aria-label="Gallery assets loaded"></progress></div>
   </dialog>
   <script src="intro.js"></script>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,7 +36,7 @@
       <img src="assets/Logo_286f9ecac6.svg" alt="K95" width="95" height="32" >
     </a>
     <nav id="main-nav" aria-label="Main navigation">
-      <a href="works.html">All Works</a><a href="studio.html#services">Services</a>
+      <a href="works.html">All Works</a><a href="services.html">Services</a>
       <a href="studio.html">Studio</a>
       <a href="contact.html">Contact</a>
     </nav>

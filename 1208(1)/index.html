@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Studio K95 - brand, digital and type design. A simple multi-page study website.">
+  <meta name="theme-color" content="#1500e1">
+  <title>K95 - Brand & Digital Design Studio</title>
+  <link rel="icon" href="assets/Logo_286f9ecac6.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- three라는 이름을 assets 안의 실제 라이브러리 파일로 연결합니다. -->
+  <script type="importmap">{"imports":{"three":"./assets/three/three.module.js"}}</script>
+  <script type="module" src="script.js"></script>
+</head>
+
+<body data-page="home">
+  <dialog id="brand-intro" aria-label="K95 introduction">
+    <img class="intro-logo" src="assets/Logo_286f9ecac6.svg" alt="K95">
+    <div class="intro-message"><p>We don’t just design.</p><p>We define attitudes.</p><small>Graphic design &amp; communication studio</small></div>
+    <div class="intro-bottom"><span id="intro-status" role="status">Preparing gallery…</span><button id="intro-skip" class="glass" autofocus>Skip ↗</button><progress id="intro-progress" max="1" aria-label="Gallery assets loaded"></progress></div>
+  </dialog>
+  <script src="intro.js"></script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- 공통 메뉴: href에 다른 HTML 파일의 이름을 적습니다. -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-current="page" aria-label="K95 home">
+      <img src="assets/Logo_286f9ecac6.svg" alt="K95" width="95" height="32" >
+    </a>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="works.html">All Works</a><a href="services.html">Services</a>
+      <a href="studio.html">Studio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button id="menu-button" class="glass" aria-controls="main-nav" aria-expanded="false">• MENU</button>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="home" class="home-section" aria-labelledby="home-title">
+      <h1 id="home-title" class="sr-only">K95 - Brand & Digital Design Studio</h1>
+      <div id="gallery" tabindex="0" role="region" aria-label="3D gallery. Scroll, drag or use arrow keys. Use All Works for the project list.">
+        <p id="loading-message">Loading gallery…<small>직접 파일을 열었다면 Live Server로 실행해 주세요.</small></p>
+      </div>
+      <div class="layout-switch glass" role="group" aria-label="Gallery layout">
+        <button data-layout="rings" aria-pressed="true">Rings</button>
+        <button data-layout="spiral" aria-pressed="false">Spiral</button>
+      </div>
+      <button id="gallery-caption" class="glass">SCROLL TO EXPLORE ↓</button>
+      <div class="home-footer"><span>Brand & Digital Design Studio</span><a href="works.html">12 / 20 selected Works</a><span>© 2026</span></div>
+      <!-- 3D 갤러리가 읽을 작품 주소와 사진입니다. 상세 내용은 works.html에 있습니다. -->
+    <nav class="gallery-links sr-only" aria-label="Selected projects">
+      <a class="gallery-item" href="works.html#project-01" data-image="assets/cover_9f63b925ac.webp">MN</a>
+      <a class="gallery-item" href="works.html#project-02" data-image="assets/coveramts_0ed2147794.webp">AMTS Card</a>
+      <a class="gallery-item" href="works.html#project-03" data-image="assets/Frame_47_b43c8446df.webp">Tap2 </a>
+      <a class="gallery-item" href="works.html#project-04" data-image="assets/Frame_55_d1b9c06478.webp">ACAF / Riti della Settimana Santa</a>
+      <a class="gallery-item" href="works.html#project-05" data-image="assets/Frame_54_result_cb2c59b7b4.webp">Cosmo</a>
+      <a class="gallery-item" href="works.html#project-06" data-image="assets/Frame_67_cf6bf1ed7b.webp">Incontri sulla prevenzione delle malattie infettive</a>
+      <a class="gallery-item" href="works.html#project-07" data-image="assets/Frame_62_fd64a2478f.webp">Etinvest</a>
+      <a class="gallery-item" href="works.html#project-08" data-image="assets/Frame_71_result_40d0807ab3.webp">Wratislavia Cantans</a>
+      <a class="gallery-item" href="works.html#project-09" data-image="assets/cover_d4ed900b57.jpg">Stelvio Grotesk</a>
+      <a class="gallery-item" href="works.html#project-10" data-image="assets/OD_result_e11bf9e2e6.webp">Ortigia Design</a>
+      <a class="gallery-item" href="works.html#project-11" data-image="assets/cover_6cc5e46bed.jpg">Massoneria and Fascismo</a>
+      <a class="gallery-item" href="works.html#project-16" data-image="assets/cover_f3fc78436b.webp">Light in the Darkness</a>
+    </nav>
+  </section>
+  </main>
+  <footer class="site-footer"><span>© 2026 / K95 is a brand of Arti Grafiche Leonardi</span><a href="https://k95.it/en" target="_blank" rel="noreferrer">Original K95 website ↗</a><p>This local study site uses no analytics or advertising scripts.</p></footer>
+  
+  <noscript><p class="noscript-note">JavaScript를 켜면 메뉴·필터·3D 기능을 사용할 수 있습니다.</p></noscript>
+</body>
+</html>

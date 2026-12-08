@@ -13,3 +13,7 @@ K95 REDESIGN — Interaction Restoration V2
 
 V3 — Studio / Services integrated
 Services navigation opens studio.html#services. services.html is retained as a compatibility redirect, not duplicate content. The accordion, related work and inquiry links, proposed workflow and FAQ were moved from the previous Services page. Studio content covers all main official sections, all 46 listed awards and five team profiles. Additional official copy is summarized. External footer features not implemented locally link to the official source. Source: https://k95.it/en/studio (2026-12-04). No changes to gallery or intro scripts.
+
+V4: Services is an independent page. Six category buttons replace the popup, industry dropdown, search and reset. Project detail includes related works and inquiry CTA, with a scroll-sensitive quick inquiry. Six process stages are illustrative, not verified studio policy. Existing inquiry form is preview-only.
+
+V5: Services uses five open sections and individual illustrative workflows. Contact service options match All Works. No accordion on Services.
